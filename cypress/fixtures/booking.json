@@ -1,0 +1,11 @@
+{
+    "firstname" : "Douglas",
+    "lastname" : "Castro",
+    "totalprice" : 500,
+    "depositpaid" : true,
+    "bookingdates" : {
+        "checkin" : "2025-08-26",
+        "checkout" : "2025-08-30"
+    },
+    "additionalneeds" : "Breakfast"
+}
